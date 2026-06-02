@@ -1,0 +1,84 @@
+{
+  "missingness": {
+    "price": {
+      "null_pct": 0.0,
+      "flag": false
+    },
+    "load": {
+      "null_pct": 0.0,
+      "flag": false
+    },
+    "wind": {
+      "null_pct": 0.0,
+      "flag": false
+    },
+    "solar": {
+      "null_pct": 0.0,
+      "flag": false
+    }
+  },
+  "duplicates": {
+    "duplicate_timestamps": 0
+  },
+  "dst": {
+    "has_23h_day": true,
+    "has_25h_day": true,
+    "days_23h": [
+      "2023-03-26",
+      "2024-03-31"
+    ],
+    "days_25h": [
+      "2023-10-29",
+      "2024-10-27"
+    ]
+  },
+  "outliers": {
+    "price": {
+      "count": 85,
+      "lower_bound": -85.73,
+      "upper_bound": 261.12,
+      "examples": {
+        "2023-01-23 09:00:00+01:00": 270.22,
+        "2023-05-28 13:00:00+02:00": -129.91,
+        "2023-05-28 14:00:00+02:00": -129.96,
+        "2023-05-28 15:00:00+02:00": -98.08,
+        "2023-05-29 13:00:00+02:00": -95.11
+      }
+    },
+    "load": {
+      "count": 0,
+      "lower_bound": 1403.508,
+      "upper_bound": 104571.397,
+      "examples": {}
+    },
+    "wind": {
+      "count": 0,
+      "lower_bound": -44062.765,
+      "upper_bound": 74065.875,
+      "examples": {}
+    },
+    "solar": {
+      "count": 29,
+      "lower_bound": -32329.67,
+      "upper_bound": 43115.77,
+      "examples": {
+        "2024-05-14 12:00:00+02:00": 44281.0,
+        "2024-05-14 13:00:00+02:00": 43880.692,
+        "2024-06-25 11:00:00+02:00": 44374.033,
+        "2024-06-25 12:00:00+02:00": 46708.32,
+        "2024-06-25 13:00:00+02:00": 47070.423
+      }
+    }
+  },
+  "coverage": {
+    "gap_count": 0,
+    "gaps": []
+  },
+  "alignment": {
+    "rows": 17521,
+    "min": "2023-01-01 00:00:00+01:00",
+    "max": "2024-12-31 00:00:00+01:00",
+    "freq_inferred": "h",
+    "monotonic_increasing": true
+  }
+}
